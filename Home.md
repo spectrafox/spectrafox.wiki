@@ -1,0 +1,11 @@
+#Welcome to the SpectraFox Wiki!
+
+This wiki is intended to explain all essential features of Spectrafox,
+and to give you a tutorial of how to use them.
+
+Please feel free to contribute to this wiki.
+
+## Introduction
+
+[Download and Setup](DownloadAndSetup)
+[Windows and User Interface](UserInterface)
