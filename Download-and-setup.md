@@ -13,6 +13,6 @@ Check the changelogs of each version for their differences in features.
 
 [[images/howto-download.png]]
 
-The standard setup requires Administrator previleges on your computer, since it tries to install the software to the standard program folder on your system disk. If you do not have elevated privileges on your computer, you might also download a low-privilege version, which installs to your user directory.
+The standard setup requires Administrator privileges on your computer, since it tries to install the software to the standard program folder on your system disk. If you do not have elevated privileges on your computer, you might also download a low-privilege version, which installs to your user directory.
 
 [[images/howto-download-lowpriv.png]]
