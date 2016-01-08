@@ -7,5 +7,6 @@ Please feel free to contribute to this wiki.
 
 ## Introduction
 
-[Download and Setup](DownloadAndSetup)
-[Windows and User Interface](UserInterface)
+[Download and setup](Download and setup)
+
+[Windows and User Interface](User interface)
