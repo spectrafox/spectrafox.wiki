@@ -7,7 +7,7 @@ If an update is available, it will show a hint in the lower right corner of the 
 [[images/UpdateHint.png]]
 
 By clicking on this message the update window will open.
-[[images/UpdateWindow]]
+[[images/UpdateWindow.png]]
 
 The central part of the window shows you the changelog of the new version.
 If you click on *Install update*, SpectraFox will close and start the setup.
