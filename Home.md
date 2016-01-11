@@ -11,11 +11,11 @@ Please feel free to contribute to this wiki.
 
 ## Introduction
 
-1. [Download and Setup](FirstSteps/DownloadAndSetup)
-2. [First Start](FirstSteps/FirstStart)
+1. [Download and Setup](DownloadAndSetup)
+2. [First Start](FirstStart)
 
 ## Windows
 
-1. [Main Window](Windows/MainWindow/MainWindow)
-2. [Folder Browser](Windows/FolderBrowser/FolderBrowser)
-3. [Data Browser](Windows/DataBrowser/DataBrowser)
+1. [Main Window](MainWindow)
+2. [Folder Browser](FolderBrowser)
+3. [Data Browser](DataBrowser)
