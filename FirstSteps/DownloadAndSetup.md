@@ -19,4 +19,6 @@ The standard setup requires Administrator privileges on your computer, since it 
 
 ## Setup
 
-Start the just downloaded file, and follow the instructions of the wizard.
+Start the file you just downloaded, and follow the instructions of the wizard.
+If you have selected the low-privilege version, please select a setup folder,
+which does not require administrator privileges to write to.

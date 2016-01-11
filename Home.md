@@ -13,6 +13,7 @@ Please feel free to contribute to this wiki.
 
 1. [Download and Setup](DownloadAndSetup)
 2. [First Start](FirstStart)
+3. [Automatic Update](Update)
 
 ## Windows
 
