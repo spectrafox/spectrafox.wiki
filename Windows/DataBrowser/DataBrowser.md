@@ -9,9 +9,9 @@ click on the reload button in the menu bar !(images/ReloadButton.png), and Spect
 
 The data browser is devided into three parts:
 
-1. The (measurement data list)[#measurement-data-list], which contains the details of all discovered files \(A\),
-2. the (spectroscopy viewer)[#spectroscopy-viewer] \(B\), and
-3. the (scanimage viewer)[#scanimage-viewer] \(C\).
+1. The (measurement data list)[DataBrowser#measurement-data-list], which contains the details of all discovered files \(A\),
+2. the (spectroscopy viewer)[DataBrowser#spectroscopy-viewer] \(B\), and
+3. the (scanimage viewer)[DataBrowser#scanimage-viewer] \(C\).
 
 
 ## Measurement Data List
@@ -36,12 +36,12 @@ The latter two can be hidden, if the window width is too low.
 ### Search and Filter
 
 The data browser allows to search and filter the list for specific entries.
-For this click open the filter menu:
+For this open the filter menu:
 
 [[images/FilterMenu.png]]
 
 For the filter and search patterns you can use \* as a placeholder for arbitrary text.
-For a quicker access SpectraFox can store the last used patterns.
+For a quicker access SpectraFox stores the last used patterns.
 
 The sorting of the list is by default given by the file date. It can be changed via the sorting menu:
 
@@ -49,19 +49,19 @@ The sorting of the list is by default given by the file date. It can be changed 
 
 ### Spectroscopy File Selection
 
-If you select a *single* entry in the data list it will get loaded to the
-(spectroscopy)[#spectroscopy-viewer] or (scanimage viewer)[#scanimage-viewer]
+If you select a *single* one-dimensional data file, such as spectroscopy data, 
+the data will be get loaded to the (spectroscopy viewer)[DataBrowser#spectroscopy-viewer]
 on the right hand side of the window. Thereby the record location of one-dimensional spectra
-will be marked on top of the topography image by an \"x\".
+will be marked on top of the topography image in the (scanimage viewer)[DataBrowser#scanimage-viewer]
+by an "x", if a scan image at the right location was selected before.
 
 ### Image File Selection
 
 If you select a *single* topography image it will get plotted as a color scale plot in the
-scan image viewer. On selection of *multiple* topography images SpectraFox will combine them a single image,
-that will be plotted.
+(scanimage viewer)[DataBrowser#scanimage-viewer]. On selection of *multiple* topography images SpectraFox will combine them
+to a single image which gets be plotted.
 
 [[images/CombinedTopography.png]]
-
 
 ## Spectroscopy Viewer
 
