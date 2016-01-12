@@ -43,11 +43,12 @@ Please feel free to contribute to this wiki.
   - [regauge dI/dV data to the numeric derivative of the current](Spectroscopy_Regauge)
   
 3. *Visualization Tools*: provides tools for data visualization
-[[DataTreatments/images/ContextMenuVisualizationTools.png]]
+[[DataTreatments/images/ContextMenuVisualizationToolsLarge.png]]
   - [plot spectra as stacked contour plot](Spectroscopy_LinePlot)
   
 4. *Non-linear Data Fitting*: provides non-linear fit procedures of single or multiple models to measurement data
-[[Windows/NonLinearFit/images/ContextMenuNonLinearFitSingle.png]] [[Windows/NonLinearFit/images/ContextMenuNonLinearFitDouble.png]]
+[[Windows/NonLinearFit/images/ContextMenuNonLinearFitSingle.png]]
+[[Windows/NonLinearFit/images/ContextMenuNonLinearFitDouble.png]]
   - [fitting a single data set](NonLinearFitSingle)
   - [fitting of two coupled data sets](NonLinearFitDouble)
   
