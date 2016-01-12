@@ -17,3 +17,18 @@ The window is separated into several regions:
 
 # Plot Properties
 
+The plotted data be changed via the sidebar opened by hovering over the "data"-button in the
+lower right corner of the plot: [[images/DataButton.png]]
+
+The style of the plot can be changed via the side-bar opened by hovering over the "style"-button
+in the lower left corner of the plot: [[images/StyleButton.png]]
+
+Both side-bars are shown below:
+[[images/StyleSidebar.png]] [[images/DataSidebar.png]]
+
+In the "style"-sidebar you can change the stacking of different plots, if multiple spectra are plotted.
+The plotted data can be adapted in its color, symbol and line-thickness for each dataset.
+
+In the "data"-sidebar you can select single or multiple columns to be plotted in the y-axis,
+versus a single x-axis column. The column-list can be filtered by clicking on the filter-icon
+next to the listbox, which may be useful for large datasets.
