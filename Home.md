@@ -26,22 +26,30 @@ Please feel free to contribute to this wiki.
 
 ## Data Treatment Procedures
 
-1. *Data Manipulation Procedures*: provides tools to change data in a direct way [[DataTreatments/images/ContextMenuDataManipulation.png]]
+1. *Data Manipulation Procedures*: provides tools to change data in a direct way
+[[DataTreatments/images/ContextMenuDataManipulationLarge.png]]
   - [average columns in a single file](Spectroscopy_AverageColumns#average-columns-within-a-single-file)
   - [average columns between multiple files](Spectroscopy_AverageColumns#average-columns-between-multiple-files)
   - [add or substract scalars or reference columns](Spectroscopy_AddOrSubstract)
   - [multiply or divide scalars or reference columns](Spectroscopy_MultiplyOrDivide)
   - [crop data columns](Spectroscopy_Crop)
-2. *Numeric Manipulation Procedures*: provides tools that are suited for further data evaluation [[DataTreatments/images/ContextMenuNumericManipulation.png]]
+  
+2. *Numeric Manipulation Procedures*: provides tools that are suited for further data evaluation
+[[DataTreatments/images/ContextMenuNumericManipulationLarge.png]]
   - [reverse the order of data](Spectroscopy_ReverseOrder)
   - [smooth data](Spectroscopy_Smooth)
   - [normalize data](Spectroscopy_Normalize)
   - [calculate the numeric derivative of measurement data](Spectroscopy_NumericDerivative)
   - [regauge dI/dV data to the numeric derivative of the current](Spectroscopy_Regauge)
-3. *Visualization Tools*: provides tools for data visualization [[DataTreatments/images/ContextMenuVisualizationTools.png]]
+  
+3. *Visualization Tools*: provides tools for data visualization
+[[DataTreatments/images/ContextMenuVisualizationTools.png]]
   - [plot spectra as stacked contour plot](Spectroscopy_LinePlot)
-4. *Non-linear Data Fitting*: provides non-linear fit procedures of single or multiple models to measurement data [[Windows/NonLinearFit/images/ContextMenuNonLinearFitSingle.png]] [[Windows/NonLinearFit/images/ContextMenuNonLinearFitDouble.png]]
+  
+4. *Non-linear Data Fitting*: provides non-linear fit procedures of single or multiple models to measurement data
+[[Windows/NonLinearFit/images/ContextMenuNonLinearFitSingle.png]] [[Windows/NonLinearFit/images/ContextMenuNonLinearFitDouble.png]]
   - [fitting a single data set](NonLinearFitSingle)
   - [fitting of two coupled data sets](NonLinearFitDouble)
-5. *Special Tools*: specialized tools, that are not limited to the selection of items in the list [[images/SpecialTools.png]]
+  
+5. *Special Tools*: specialized tools, that are not limited to the selection of items in the list [[images/SpecialToolsLarge.png]]
   - [spectral intensity map plotter](SpectralIntensityMapPlotter)
