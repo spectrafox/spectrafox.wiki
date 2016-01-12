@@ -96,4 +96,28 @@ for the next development steps.
 
 ## Spectroscopy Preview
 
+This preview area plots the selected spectroscopy data files. If you select multiple files
+they can be plotted together on top of each other or stacked by a given offset.
+Just open the menu on top of the list for this, and select "show together in the preview plot".
+
+The plotted columns can be changed by opening the side-bar by hovering with the mouse over the
+button "data" in the lower right corner of the plot. The plot style can be changed by hovering
+over the button "style" in the lower left corner of the plot.
+
+Further details and functionalities are explained in the section
+of the [spectroscopy data viewer](SpectroscopyDataViewer).
+
 ## Topography Preview
+
+This preview area plot selected topography images. If multiple images are selected
+it combines them into a single image, considering the different record locations of the individual images.
+For each selected spectrum that is recorded in the area of the plotted image a "x"
+is drawed at the record location.
+
+You can select the plotted channels by opening the side-bar by hovering over the "channel"-button
+on the top left corner of the preview image. The plot range can be changed by hovering over the
+"plot setup"-button on the top right corner of the image.
+Next to this button you also find access to tools, such as a line-profile extraction tool.
+
+Further details and functionalities are explained in the section
+of the [topography data viewer](TopographyDataViewer).

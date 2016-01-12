@@ -20,11 +20,14 @@ Please feel free to contribute to this wiki.
 1. [Main Window](MainWindow) - program settings and window management
 2. [Folder Browser](FolderBrowser) - project folder selection
 3. [Data Browser](DataBrowser) - browse through measurement data, apply data treatment procedures
-4. [Spectroscopy Data Viewer](SpectroscopyDataViewer) - shows details of a certain measurement file
-5. [Topography Data Viewer](TopographyDataViewer) - shows details of a certain topography image
+4. [Spectroscopy Data Viewer](SpectroscopyDataViewer) - shows details of a single measurement file, allows data point extraction
+5. [Topography Data Viewer](TopographyDataViewer) - shows details of a single topography image
 6. [Data Export](DataExport) - exports measurement data to third party file formats, e.g. for Origin or Mathematica compatibility
 
 ## Data Treatment Procedures
+
+In the following you find all data treatment procedures that are accessible
+from the [Data Browser](DataBrowser) after loading a batch of measurement files.
 
 1. *Data Manipulation Procedures*: provides tools to change data in a direct way
 [[DataTreatments/images/ContextMenuDataManipulationLarge.png]]
