@@ -15,6 +15,10 @@ The window is separated into several regions:
 5. \(E\) if this tab is selected the *extended comment* editor is shown. Here you can add additional comments, that are stored together with the file.
 6. \(F\) if \(C\) is selected, \(F\) is a simple data extraction tool. If you double click on the spectrum it will extract the closest data point available. You can simply change the format of the output, to paste-and-copy the output to third-party software, such as Excel.
 
+Use you *mouse-wheel* to zoom in and out of the plot.
+A *right-click* on will open a context menu, where you can re-adjust
+the zoom-settings, or copy the plot to the clipboard, or save it to a file.
+
 # Plot Properties
 
 The plotted data be changed via the sidebar opened by hovering over the "data"-button in the

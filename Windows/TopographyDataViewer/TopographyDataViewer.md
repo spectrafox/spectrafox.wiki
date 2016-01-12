@@ -15,6 +15,9 @@ The window is separated into several regions:
 5. \(E\) is the toolbar that contains analysis tools for this image. E.g. a [line-profile extraction tool](#line-profile-extraction).
 6. \(F\) if this tab is selected the *extended comment* editor is shown. Here you can add additional comments, that are stored together with the file.
 
+A *right-click* on the image will open a context menu,
+where you can copy the color plot, or save it to a file.
+
 # Plot Properties and Filters
 
 The plotted data and the color scheme be changed via the sidebar opened by hovering over the "channel"-button in the
