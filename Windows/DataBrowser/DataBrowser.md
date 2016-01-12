@@ -64,7 +64,7 @@ If you *right-click* on the entry, a context menu for this file will open:
 [[images/SpectroscopyContextMenu.png]]
 
 From this menu you can launch all actions dedicated to the selected file,
-such as [data export](DataExport), or other [data treatment procedures](Home#DataTreatmentProcedures).
+such as [data export](DataExport), or other [data treatment procedures](Home#data-treatment-procedures).
 
 If you select *multiple* files, and you want to apply actions to them simultaneously,
 you have to click on the "spectroscopy data tools" button on top of the file list:
@@ -74,7 +74,7 @@ you have to click on the "spectroscopy data tools" button on top of the file lis
 Here, all procedures that apply to *multiple* files are listed.
 E.g. you can plot multiple spectra in the [spectroscopy preview](#spectroscopy-preview)
 by clicking on "show together in the preview plot".
-However most of the [data treatment procedures](Home#DataTreatmentProcedures) require that you
+However most of the [data treatment procedures](Home#data-treatment-procedures) require that you
 set them up first with a single file, before you can apply them to multiple files.
 In this case they are grayed out, until you perform the action once to a single file.
 

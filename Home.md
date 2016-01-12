@@ -38,9 +38,10 @@ Please feel free to contribute to this wiki.
   - [normalize data](Spectroscopy_Normalize)
   - [calculate the numeric derivative of measurement data](Spectroscopy_NumericDerivative)
   - [regauge dI/dV data to the numeric derivative of the current](Spectroscopy_Regauge)
-3. *Visualization Tools*: provides tools for data visualization
-4. *Non-linear Data Fitting*: provides non-linear fit procedures of single or multiple models to measurement data
+3. *Visualization Tools*: provides tools for data visualization [[DataTreatments/images/ContextMenuVisualizationTools.png]]
+  - [plot spectra as stacked contour plot](Spectroscopy_LinePlot)
+4. *Non-linear Data Fitting*: provides non-linear fit procedures of single or multiple models to measurement data [[Windows/NonLinearFit/images/ContextMenuNonLinearFitSingle.png]] [[Windows/NonLinearFit/images/ContextMenuNonLinearFitDouble.png]]
   - [fitting a single data set](NonLinearFitSingle)
   - [fitting of two coupled data sets](NonLinearFitDouble)
-5. *Special Tools*: specialized tools for certain purposes, that are not limited to a selection of items in the list [[images/SpecialTools.png]]
+5. *Special Tools*: specialized tools, that are not limited to the selection of items in the list [[images/SpecialTools.png]]
   - [spectral intensity map plotter](SpectralIntensityMapPlotter)
