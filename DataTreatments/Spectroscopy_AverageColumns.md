@@ -14,7 +14,7 @@ if the result satisfies you.
 
 ## Average columns between multiple files
 
-[[image/AverageMultipleFiles.png]]
+[[images/AverageMultipleFiles.png]]
 
 Only columns that all the files have in common are shown. Select the column of interest
 and click the apply-button. The output is stored right away as additional column in *each* file.
