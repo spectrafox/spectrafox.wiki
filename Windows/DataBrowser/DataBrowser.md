@@ -1,6 +1,6 @@
 # Data Browser
 
-On opening the window it will start to scan the selected project folder for compatible measurement files.
+On opening the data browser it will start to scan the selected project folder for supported measurement files.
 If a cache file (spectrafox.sfc) could be found in the folder this file will be loaded, which speeds up
 the display of the list, but keeps no track of file changes in the folder. If you are missing some files,
 click on the reload button in the menu bar !(images/ReloadButton.png), and SpectraFox will rescan the whole directory.
@@ -10,8 +10,8 @@ click on the reload button in the menu bar !(images/ReloadButton.png), and Spect
 The data browser is devided into three parts:
 
 1. The [measurement data list](#measurement-data-list), which contains the details of all discovered files \(A\),
-2. the [spectroscopy viewer](#spectroscopy-viewer) \(B\), and
-3. the [topography viewer](#scanimage-viewer) \(C\).
+2. the [spectroscopy preview](#spectroscopy-preview) \(B\), and
+3. the [topography preview](#topography-preview) \(C\).
 
 
 ## Measurement Data List
@@ -50,19 +50,50 @@ The sorting of the list is by default given by the file date. It can be changed 
 ### Spectroscopy File Selection
 
 If you select a *single* one-dimensional data file, such as spectroscopy data, 
-the data will be get loaded to the [spectroscopy viewer](#spectroscopy-viewer)
-on the right hand side of the window. Thereby the record location of one-dimensional spectra
-will be marked on top of the topography image in the [topography viewer](#topography-viewer)
-by an "x", if a scan image at the right location was selected before.
+the data will be loaded to the [spectroscopy preview](#spectroscopy-preview)
+on the right hand side of the window. If a topography image at was selected,
+the record location of the spectrum will be marked by an "x" in color plot
+in the [topography preview](#topography-preview).
+
+A *double-click* on the preview image or the filename of a list entry
+will open the [spectroscopy data viewer](SpectroscopyDataViewer),
+which shows more measurement information stored in the file, and allows direct access to the underlying data.
+
+If you *right-click* on the entry, a context menu for this file will open:
+
+[[images/SpectroscopyContextMenu.png]]
+
+From this menu you can launch all actions dedicated to the selected file,
+such as [data export](DataExport), or other [data treatment procedures](Home#DataTreatmentProcedures).
+
+If you select *multiple* files, and you want to apply actions to them simultaneously,
+you have to click on the "spectroscopy data tools" button on top of the file list:
+
+[[images/SpectroscopyContextMenu_Multiple.png]]
+
+Here, all procedures that apply to *multiple* files are listed.
+E.g. you can plot multiple spectra in the [spectroscopy preview](#spectroscopy-preview)
+by clicking on "show together in the preview plot".
+However most of the [data treatment procedures](Home#DataTreatmentProcedures) require that you
+set them up first with a single file, before you can apply them to multiple files.
+In this case they are grayed out, until you perform the action once to a single file.
 
 ### Image File Selection
 
-If you select a *single* topography image it will get plotted as a color scale plot in the
-[topography viewer][#topography-viewer]. On selection of *multiple* topography images SpectraFox will combine them
-to a single image which gets be plotted.
+If you select a *single* topography image it will be plotted as a color scale plot in the
+[topography preview](#topography-preview). On selection of *multiple* topography images
+SpectraFox will combine them to a single image.
 
 [[images/CombinedTopography.png]]
 
-## Spectroscopy Viewer
+A *double-click* on the preview image or the filename of an entry will open the file
+in a separate [topography data viewer](TopographyDataViewer) window.
 
-## Topography Viewer
+This window is as well accessible via a *right-click* that opens the context menu.
+SpectraFox's topography data capabilities are limited to visualization features,
+rather than data manipulation features. This will be a focus of attention
+for the next development steps.
+
+## Spectroscopy Preview
+
+## Topography Preview

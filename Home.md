@@ -15,8 +15,32 @@ Please feel free to contribute to this wiki.
 2. [First Start](FirstStart)
 3. [Automatic Update](Update)
 
-## Windows
+## Main Windows
 
-1. [Main Window](MainWindow)
-2. [Folder Browser](FolderBrowser)
-3. [Data Browser](DataBrowser)
+1. [Main Window](MainWindow) - program settings and window management
+2. [Folder Browser](FolderBrowser) - project folder selection
+3. [Data Browser](DataBrowser) - browse through measurement data, apply data treatment procedures
+4. [Spectroscopy Data Viewer](SpectroscopyDataViewer) - shows details of a certain measurement file
+5. [Topography Data Viewer](TopographyDataViewer) - shows details of a certain topography image
+6. [Data Export](DataExport) - exports measurement data to third party file formats, e.g. for Origin or Mathematica compatibility
+
+## Data Treatment Procedures
+
+1. *Data Manipulation Procedures*: provides tools to change data in a direct way [[DataTreatments/images/ContextMenuDataManipulation.png]]
+  - [average columns in a single file](Spectroscopy_AverageColumns#average-columns-within-a-single-file)
+  - [average columns between multiple files](Spectroscopy_AverageColumns#average-columns-between-multiple-files)
+  - [add or substract scalars or reference columns](Spectroscopy_AddOrSubstract)
+  - [multiply or divide scalars or reference columns](Spectroscopy_MultiplyOrDivide)
+  - [crop data columns](Spectroscopy_Crop)
+2. *Numeric Manipulation Procedures*: provides tools that are suited for further data evaluation [[DataTreatments/images/ContextMenuNumericManipulation.png]]
+  - [reverse the order of data](Spectroscopy_ReverseOrder)
+  - [smooth data](Spectroscopy_Smooth)
+  - [normalize data](Spectroscopy_Normalize)
+  - [calculate the numeric derivative of measurement data](Spectroscopy_NumericDerivative)
+  - [regauge dI/dV data to the numeric derivative of the current](Spectroscopy_Regauge)
+3. *Visualization Tools*: provides tools for data visualization
+4. *Non-linear Data Fitting*: provides non-linear fit procedures of single or multiple models to measurement data
+  - [fitting a single data set](NonLinearFitSingle)
+  - [fitting of two coupled data sets](NonLinearFitDouble)
+5. *Special Tools*: specialized tools for certain purposes, that are not limited to a selection of items in the list [[images/SpecialTools.png]]
+  - [spectral intensity map plotter](SpectralIntensityMapPlotter)
