@@ -3,7 +3,7 @@
 On opening the data browser it will start to scan the selected project folder for supported measurement files.
 If a cache file (spectrafox.sfc) could be found in the folder this file will be loaded, which speeds up
 the display of the list, but keeps no track of file changes in the folder. If you are missing some files,
-click on the reload button in the menu bar !(images/ReloadButton.png), and SpectraFox will rescan the whole directory.
+click on the reload button in the menu bar [[images/ReloadButton.png]], and SpectraFox will rescan the whole directory.
 
 [[images/DataBrowser.png]]
 
