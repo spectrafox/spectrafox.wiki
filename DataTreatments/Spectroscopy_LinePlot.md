@@ -34,3 +34,7 @@ automatically. You can also manually order the list with the buttons next to the
 - *b* shifts the selected entry to the bottom of the list
 
 If the order is correct, just confirm the change with the *ok*-button.
+
+For another type of color plot visualization of spectroscopy data please have a look
+at the [spectral intensity map plotter](SpectralIntensityMapPlotter),
+which plots the spectral intensity of spectra on top of a topography image.
