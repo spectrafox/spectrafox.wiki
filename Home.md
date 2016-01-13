@@ -67,8 +67,8 @@ from the [Data Browser](DataBrowser) after loading a batch of measurement files.
 
   [[Windows/NonLinearFit/images/ContextMenuNonLinearFitSingle.png]]
   [[Windows/NonLinearFit/images/ContextMenuNonLinearFitDouble.png]]
-  - [fitting a single data set](NonLinearFitSingle)
-  - [fitting of two coupled data sets](NonLinearFitDouble)
+  - [fitting a single data set](NonLinearFit#non-linear-fit-of-single-spectroscopy-files)
+  - [fitting of two coupled data sets](NonLinearFit#non-linear-fit-of-two-spectroscopy-files)
   
 5. *Special Tools*: specialized tools, that are not limited to the selection of items in the list
 
