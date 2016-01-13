@@ -21,3 +21,4 @@ This filter often flattens the height and width of sharp features. E.g., for Kon
 The Savitzky–Golay smoothing filter is a type of filter first described in 1964 by Abraham Savitzky and Marcel J. E. Golay.
 The Savitzky–Golay method performs a local polynomial regression on a series of values to determine the smoothed value for each point.
 Its main advantage is that it preserve sharp features of the source data, such as relative maxima, minima and the width of these features.
+SpectraFox uses a second order polynomial with a moving average window.
