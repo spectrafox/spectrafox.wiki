@@ -43,10 +43,10 @@ Fit-parameters are adjustable via this input unit:
 
 [[images/FitParameterAdjust.png]]
 
-- By clicking on the *lock-symbol* you can lock a parameter and exclude it from the fit.
-- A click on the on the *chain-symbol* opens a menu to lock parameters together, and modify their values simultaneously.
+- By clicking on the *lock-symbol* \(1\) you can lock a parameter and exclude it from the fit.
+- A click on the on the *chain-symbol* \(2\) opens a menu to lock parameters together, and modify their values simultaneously.
 [[images/ChainParametersTogether.png]]
-- A click on the *smaller/larger-than-symbol* allows you to set boundaries for the values of the fit-parameter.
+- A click on the *smaller/larger-than-symbol* \(3\) allows you to set boundaries for the values of the fit-parameter.
 
 # Non-Linear Fit of Two Spectroscopy Files
 
