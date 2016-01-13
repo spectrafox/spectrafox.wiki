@@ -22,8 +22,8 @@ Please feel free to contribute to this wiki.
 
 1. [System Requirements and SPM manufacturer compatibility](RequirementsAndCompatibility)
 2. [Download and Setup](DownloadAndSetup)
-3. [First Start](FirstStart)
-4. [Automatic Update](Update)
+3. [First Start of SpectraFox](FirstStart)
+4. [Automatic Software Update](Update)
 
 ## Main Windows
 
