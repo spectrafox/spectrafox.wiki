@@ -2,11 +2,13 @@
 
 To run SpectraFox you need the following system requirements:
 
-- *Microsoft Windows Vista* or higher
+- *Microsoft Windows Vista* or higher \(x86 or x64\)
 - .NET Framework 4.5
+- 50 MB disk space
+- the amount of required system memory depends on the analyzed measurement project size
 
-If you do not have installed the .NET Framework, it will be installed
-automatically during the setup process.
+If you do not have installed the .NET Framework,
+it will be installed automatically during the setup process.
 
 # SPM Manufacturer Compatibility
 
@@ -17,9 +19,9 @@ Thus it contains several import routines to handle different measurement data fi
 So far these file-types and manufacturers are supported:
 
 manufacturer | filetype
------------------------
-Nanonis 	 | bias spectroscopy \(.dat\)
-Nanonis 	 | z spectroscopy \(.dat\)
-Nanonis 	 | scan images \(.sxm\)
-Createc 	 | bias spectroscopy \(.VERT\)
-Createc 	 | scan images \(.dat\)
+-------------|----------
+[Nanonis](http://www.specs-zurich.com/en/home.html) | bias spectroscopy \(.dat\)
+[Nanonis](http://www.specs-zurich.com/en/home.html) | z spectroscopy \(.dat\)
+[Nanonis](http://www.specs-zurich.com/en/home.html) | scan images \(.sxm\)
+[Createc](http://createc.de/) | bias spectroscopy \(.VERT\)
+[Createc](http://createc.de/) | scan images \(.dat\)
