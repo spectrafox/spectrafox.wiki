@@ -21,11 +21,11 @@ the zoom-settings, or copy the plot to the clipboard, or save it to a file.
 
 # Plot Properties
 
-The plotted data be changed via the sidebar opened by hovering over the "data"-button in the
-lower right corner of the plot: [[images/DataButton.png]]
+The plotted data be changed in the sidebar, which is opened by hovering over the "data columns"-button
+in the top right corner in the toolbar on top of the plot: [[images/DataButton.png]]
 
-The style of the plot can be changed via the side-bar opened by hovering over the "style"-button
-in the lower left corner of the plot: [[images/StyleButton.png]]
+The style of the plot can be changed in the side-bar, which is opened by hovering over the "style"-button
+in the top left corner in the toolbar on top of the plot: [[images/StyleButton.png]]
 
 Both side-bars are shown below:
 
