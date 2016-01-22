@@ -1,22 +1,22 @@
-# Add or Substract Scalars or Reference Columns
+# Add or Subtract Scalars or Reference Columns
 
-SpectraFox can add or substract scalar values to or from data columns,
-or add or substract the data of a reference-column within the same file.
-A possible usage scenario in scanning tunneling microscopy would be to substract a small voltage offset in the bias voltage.
+SpectraFox can add or subtract scalar values to or from data columns,
+or add or subtract the data of a reference-column within the same file.
+A possible usage scenario in scanning tunneling microscopy would be to subtract a small voltage offset in the bias voltage.
 
 [[images/DataSummation.png]]
 
-On the top right corner of the window you select whether to add or substract a constant scalar to or from the data,
-or to add or substract the data of a reference column.
+On the top right corner of the window you select whether to add or subtract a constant scalar to or from the data,
+or to add or subtract the data of a reference column.
 
-[[images/AddSubstract_AddScalar.png]] [[images/AddSubstract_AddColumn.png]]
+[[images/AddSubtract_AddScalar.png]] [[images/AddSubtract_AddColumn.png]]
 
 The settings for both cases are stored separately. So if you want to apply the procedure to
 multiple files simultaneously you do not have to set up each batch processing separately.
 
-# Add or Substract Two Datasets
+# Add or Subtract Two Datasets
 
-SpectraFox also allows to add or substract two datasets from two different files from each other.
+SpectraFox also allows to add or subtract two datasets from two different files from each other.
 This may be helpful to determine differences between two spectra.
 
 To start the summation tool you have to select two spectroscopy files in the list

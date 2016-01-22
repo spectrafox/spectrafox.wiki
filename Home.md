@@ -44,8 +44,8 @@ from the [Data Browser](DataBrowser) after loading a batch of measurement files.
   [[DataTreatments/images/ContextMenuDataManipulationLarge.png]]
   - [average columns in a single file](Spectroscopy_AverageColumns#average-columns-within-a-single-file)
   - [average columns between multiple files](Spectroscopy_AverageColumns#average-columns-between-multiple-files)
-  - [add or substract scalars or reference columns](Spectroscopy_AddOrSubstract)
-  - [add or substract two datasets from each other](Spectroscopy_AddOrSubstract#add-or-substract-two-datasets)
+  - [add or subtract scalars or reference columns](Spectroscopy_AddOrSubtract)
+  - [add or subtract two datasets from each other](Spectroscopy_AddOrSubtract#add-or-subtract-two-datasets)
   - [multiply or divide scalars or reference columns](Spectroscopy_MultiplyOrDivide)
   - [crop data columns](Spectroscopy_Crop)
   
