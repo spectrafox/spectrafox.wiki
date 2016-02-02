@@ -27,7 +27,7 @@ These fit-models require more calculation time, which is why their parameter spa
 
 ### Superconductors
 
-- [BCS-model vor conventional superconductors](FitModel_BCS)
+- [BCS-model for conventional superconductors](FitModel_BCS)
 
 ### Inelastic Tunneling Spectroscopy \(IETS\)
 
