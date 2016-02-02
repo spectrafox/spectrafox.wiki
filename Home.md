@@ -61,14 +61,14 @@ from the [Data Browser](DataBrowser) after loading a batch of measurement files.
 3. *Visualization Tools*: provides tools for data visualization
 
   [[DataTreatments/images/ContextMenuVisualizationToolsLarge.png]]
-  - [plot spectra as stacked contour plot](Spectroscopy_LinePlot)
+  - [plot spectra as stacked color plot](Spectroscopy_LinePlot)
   
 4. *Non-linear Data Fitting*: provides non-linear fit procedures of single or multiple models to measurement data
 
   [[Windows/NonLinearFit/images/ContextMenuNonLinearFitSingle.png]]
   [[Windows/NonLinearFit/images/ContextMenuNonLinearFitDouble.png]]
-  - [fitting a single data set](NonLinearFit#non-linear-fit-of-single-spectroscopy-files)
-  - [fitting of two coupled data sets](NonLinearFit#non-linear-fit-of-two-spectroscopy-files)
+  - [fitting a single dataset](NonLinearFit#non-linear-fit-of-single-spectroscopy-files)
+  - [fitting of two coupled datasets](NonLinearFit#non-linear-fit-of-two-spectroscopy-files)
   
 5. *Special Tools*: specialized tools, that are not limited to the selection of items in the list
 
