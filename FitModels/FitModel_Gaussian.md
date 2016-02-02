@@ -9,6 +9,6 @@ Parameters:
 - *y_0*: offset in y direction
 - *x_center*: center of the peak
 - *A*: amplitude of the peak
-	* Area = A 2 *w* sqrt(Pi/2);
+	* Area = 2 *A* *w* sqrt(Pi/2);
 - *w*: width of the resonance
 	* FWHM = 2 *w* sqrt(ln(4))
