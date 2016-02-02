@@ -27,7 +27,7 @@ These fit-models require more calculation time, which is why their parameter spa
 
 ### Superconductors
 
-- [BCS - normal tip / superconducting sample](FitModel_BCS_NormalTipSCSample)
+- [BCS-model vor conventional superconductors](FitModel_BCS)
 
 ### Inelastic Tunneling Spectroscopy \(IETS\)
 
