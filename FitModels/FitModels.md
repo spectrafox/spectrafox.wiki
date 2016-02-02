@@ -12,7 +12,7 @@ You can always add multiple models to fit several spectral features, and couple 
 ## Interference Models
 
 - [Fano function](FitModel_Fano)
-- [Frota function](FitModel_Frota)
+- [Frota function and numeric derivative](FitModel_Frota)
 
 ## General Models
 
