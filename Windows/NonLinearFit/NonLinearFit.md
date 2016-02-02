@@ -45,6 +45,7 @@ Fit-parameters are adjustable via this input unit:
 
 - By clicking on the *lock-symbol* \(1\) you can lock a parameter and exclude it from the fit.
 - A click on the on the *chain-symbol* \(2\) opens a menu to lock parameters together, and modify their values simultaneously.
+
 [[images/ChainParametersTogether.png]]
 - A click on the *smaller/larger-than-symbol* \(3\) allows you to set boundaries for the values of the fit-parameter.
 
