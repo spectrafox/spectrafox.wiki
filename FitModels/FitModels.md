@@ -14,7 +14,7 @@ You can always add multiple models to fit several spectral features, and couple 
 - [Fano function](FitModel_Fano)
 - [Frota function](FitModel_Frota)
 
-## Other
+## General Models
 
 - [Polynomial function](FitModel_Polynomial)
 - [Exponential function](FitModel_Exponential)
