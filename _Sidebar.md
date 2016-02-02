@@ -1,6 +1,7 @@
 ### Introduction
 
 1. [System Requirements](RequirementsAndCompatibility)
+1. [SPM compatibility](RequirementsAndCompatibility#spm-manufacturer-compatibility)
 2. [Download and Setup](DownloadAndSetup)
 3. [First Start](FirstStart)
 4. [Automatic Update](Update)
@@ -18,11 +19,11 @@
 
 1. *Data Manipulation*:
 
-  - [average columns \(single file\)](Spectroscopy_AverageColumns#average-columns-within-a-single-file)
-  - [average columns \(multiple files\)](Spectroscopy_AverageColumns#average-columns-between-multiple-files)
-  - [add/subtract \(single dataset\)](Spectroscopy_AddOrSubtract)
-  - [add/subtract \(two datasets\)](Spectroscopy_AddOrSubtract#add-or-subtract-two-datasets)
-  - [multiply/divide \(single dataset)](Spectroscopy_MultiplyOrDivide)
+  - [average columns in a single file](Spectroscopy_AverageColumns#average-columns-within-a-single-file)
+  - [average columns between multiple files](Spectroscopy_AverageColumns#average-columns-between-multiple-files)
+  - [add/subtract scalars or reference columns](Spectroscopy_AddOrSubtract)
+  - [add/subtract two files](Spectroscopy_AddOrSubtract#add-or-subtract-two-datasets)
+  - [multiply/divide scalars of reference columns](Spectroscopy_MultiplyOrDivide)
   - [crop data columns](Spectroscopy_Crop)
   
 2. *Numeric Manipulation*:
