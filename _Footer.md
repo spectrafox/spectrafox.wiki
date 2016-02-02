@@ -1,0 +1,1 @@
+official project webpage: [SpectraFox.com](http://spectrafox.com) | contact via mail at: <img src="http://spectrafox.com/images/style/contact_s.png" height="14">
