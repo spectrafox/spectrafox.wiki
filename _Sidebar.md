@@ -1,9 +1,11 @@
+[Welcome and Overview](Home)
+
 ### Introduction
 
 1. [System Requirements](RequirementsAndCompatibility)
-1. [SPM compatibility](RequirementsAndCompatibility#spm-manufacturer-compatibility)
+1. [SPM Compatibility](RequirementsAndCompatibility#spm-manufacturer-compatibility)
 2. [Download and Setup](DownloadAndSetup)
-3. [First Start](FirstStart)
+3. [First Start of SpectraFox](FirstStart)
 4. [Automatic Update](Update)
 
 ### Main Windows
