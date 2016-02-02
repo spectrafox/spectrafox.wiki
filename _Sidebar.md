@@ -42,6 +42,7 @@
 
   - [fit \(single dataset\)](NonLinearFit#non-linear-fit-of-single-spectroscopy-files)
   - [fit \(two coupled data sets\)](NonLinearFit#non-linear-fit-of-two-spectroscopy-files)
+  - [overview of fit-models](FitModels)
   
 5. *Special Tools*:
 

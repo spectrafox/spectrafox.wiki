@@ -1,9 +1,9 @@
 # Non-Linear Least Square Fitting
 
 Fitting experimental data to physical models is often necessary in data analysis.
-SpectraFox includes a fit-engine that allows to fit data of a single spectrum,
-or even of two different datasets with coupled parameter sets.
-It supports as well the combined fit of multiple fit-models simultaneously.
+SpectraFox includes a fit-engine that allows to fit data of [a single spectrum](#non-linear-fit-of-single-spectroscopy-files),
+or even of [two different datasets with coupled parameter sets](#non-linear-fit-of-two-spectroscopy-files).
+It supports as well the combined fit of multiple [fit-models](FitModels) simultaneously.
 
 Depending on whether a single dataset or two datasets shall be fitted, you can open
 the fit dialog after selecting the files in the [data browser](DataBrowser) via
@@ -28,7 +28,7 @@ SpectraFox supports the following fit algorithms:
 - \(B\) launches the fit immediately, whereas \(C\) allows to add each fit-dialog to a queue, which is worked through one after another.
 - \(D\) shows the output of the fit-algorithm, usually echoing the current parameter set, and any progress in finding better parameters.
 - \(E\) shows the data to be fitted, that is selected in \(F\). Also a preview of the current fit-model with its parameters is shown.
-- With \(G\) you can add fit-models to the current dataset. You can add as many models as you like. SpectraFox combines these models to a single fit-function.
+- With \(G\) you can [add fit-models](FitModels] to the current dataset. You can add as many models as you like. SpectraFox combines these models to a single fit-function.
 - \(H\) shows a list of all fit-models currently added. You can [modify the fit-parameters](#changing-a-fit-parameter), lock them, or give them boundaries.
 - In \(J\) you can export or import the current status of the fit.
 - After fitting you can generate data according to the fit-models as new data column in \(K\).
