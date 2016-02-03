@@ -1,4 +1,4 @@
-# BCS models for conventional superconductors
+#  Inelastic Tunneling Spectroscopy (IETS) - magnetic spin-flips
 
 This fit model calculates the current by convolution of tip and sample density of states.
 
