@@ -57,13 +57,18 @@ from the [Data Browser](DataBrowser) after loading a batch of measurement files.
   - [normalize data](Spectroscopy_Normalize)
   - [calculate the numeric derivative of measurement data](Spectroscopy_NumericDerivative)
   - [regauge dI/dV data to the numeric derivative of the current](Spectroscopy_Regauge)
-  
-3. *Visualization Tools*: provides tools for data visualization
+
+3. *atomic force microscopy tools*: provides tools that are suited for atomic force microscopy experiments
+
+  [[DataTreatments/images/ContextMenuAFMToolsLarge.png]]
+  - [force and current deconvolution](AFM_ForceCurrentDeconvolution)
+    
+4. *Visualization Tools*: provides tools for data visualization
 
   [[DataTreatments/images/ContextMenuVisualizationToolsLarge.png]]
   - [plot spectra as stacked color plot](Spectroscopy_LinePlot)
   
-4. *Non-linear Data Fitting*: provides non-linear fit procedures of single or multiple models to measurement data
+5. *Non-linear Data Fitting*: provides non-linear fit procedures of single or multiple models to measurement data
 
   [[Windows/NonLinearFit/images/ContextMenuNonLinearFitSingle.png]]
   [[Windows/NonLinearFit/images/ContextMenuNonLinearFitDouble.png]]
@@ -71,7 +76,7 @@ from the [Data Browser](DataBrowser) after loading a batch of measurement files.
   - [fitting of two coupled datasets](NonLinearFit#non-linear-fit-of-two-spectroscopy-files)
   - [overview of fit-models](FitModels)
   
-5. *Special Tools*: specialized tools, that are not limited to the selection of items in the list
+6. *Special Tools*: specialized tools, that are not limited to the selection of items in the list
 
   [[images/SpecialToolsLarge.png]]
   - [spectral intensity map plotter](SpectralIntensityMapPlotter)

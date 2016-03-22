@@ -36,16 +36,20 @@
   - [numeric derivative of data](Spectroscopy_NumericDerivative)
   - ["regauge" dI/dV data](Spectroscopy_Regauge)
   
-3. *Visualization*:
+3. *atomic force microscopy tools*:
+
+  - [force and current deconvolution](AFM_ForceCurrentDeconvolution)
+      
+4. *Visualization*:
 
   - [stacked color plots](Spectroscopy_LinePlot)
   
-4. *Non-linear Fitting*:
+5. *Non-linear Fitting*:
 
   - [fit \(single dataset\)](NonLinearFit#non-linear-fit-of-single-spectroscopy-files)
   - [fit \(two coupled data sets\)](NonLinearFit#non-linear-fit-of-two-spectroscopy-files)
   - [overview of fit-models](FitModels)
   
-5. *Special Tools*:
+6. *Special Tools*:
 
   - [spectral intensity maps](SpectralIntensityMapPlotter)
