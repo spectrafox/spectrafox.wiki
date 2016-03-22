@@ -28,7 +28,11 @@ that are selected for the preview in the settings-menu:
 
 [[images/SettingsMenu.png]]
 
-The general properties of the data are shown right to the preview image.
+In this menu you can select the three most preferred data columns you would like to use see in the
+preview images. If the 1st choice is not found in the data file, SpectraFox will search for the
+2nd choice, and so on.
+
+The general properties of the data are shown to the right of the preview image.
 It shows the measurement dimensions, the comment entered by the user during the measurement,
 the available data columns and channels, and a box with quick access tools.
 The latter two can be hidden, if the window width is too low.
@@ -67,13 +71,13 @@ From this menu you can launch all actions dedicated to the selected file,
 such as [data export](DataExport), or other [data treatment procedures](Home#data-treatment-procedures).
 
 If you select *multiple* files, and you want to apply actions to them simultaneously,
-you have to click on the "spectroscopy data tools" button on top of the file list:
+you have to click on the "spectroscopy data tools" menu button on top of the file list:
 
 [[images/SpectroscopyContextMenu_Multiple.png]]
 
 Here, all procedures that apply to *multiple* files are listed.
 E.g. you can plot multiple spectra in the [spectroscopy preview](#spectroscopy-preview)
-by clicking on "show together in the preview plot".
+by clicking on "plot selected files together".
 However most of the [data treatment procedures](Home#data-treatment-procedures) require that you
 set them up first with a single file, before you can apply them to multiple files.
 In this case they are grayed out, until you perform the action once to a single file.
