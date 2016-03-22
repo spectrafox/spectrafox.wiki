@@ -56,7 +56,8 @@ from the [Data Browser](DataBrowser) after loading a batch of measurement files.
   - [smooth data](Spectroscopy_Smooth)
   - [normalize data](Spectroscopy_Normalize)
   - [calculate the numeric derivative of measurement data](Spectroscopy_NumericDerivative)
-  - [regauge dI/dV data to the numeric derivative of the current](Spectroscopy_Regauge)
+  - [regauge dI/dV data by known lockin parameters](Spectroscopy_Regauge#regauging-by-lockin-parameters)
+  - [regauge dI/dV data to the numeric derivative of the current](Spectroscopy_Regauge#regauging-to-the-numeric-derivative-of-the-current)
 
 3. *atomic force microscopy tools*: provides tools that are suited for atomic force microscopy experiments
 
