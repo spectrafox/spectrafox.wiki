@@ -30,5 +30,7 @@ manufacturer | data type | file extension
 [Createc/STMAFM](http://createc.de/) | scan images | .dat
 [Nanotec/WSxM](http://wsxmsolutions.com/) | scan images | .stp, .top, .ch1, ...
 [Nanotec/WSxM](http://wsxmsolutions.com/) | spectroscopy | .cur
+[Bruker-AFM](https://www.bruker.com/products/surface-and-dimensional-analysis/atomic-force-microscopes.html) | scan images | .FLT
+[Bruker-AFM](https://www.bruker.com/products/surface-and-dimensional-analysis/atomic-force-microscopes.html) | spectroscopy | .dat
 
 
